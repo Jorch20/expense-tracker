@@ -681,7 +681,7 @@ The solution was designed to prioritize maintainability, separation of concerns,
 ## Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Jorch20/expense-tracker.git
 
 cd ExpenseTracker
 ```
@@ -717,13 +717,17 @@ dotnet restore
 
 dotnet build
 
-dotnet run --project src/ExpenseTracker.Api
+dotnet run --project src/ExpenseTracker.Api --launch-profile https
+
 ```
 
 Swagger:
 
 ```text
-https://localhost:7155/swagger
+Verify the listening URLs displayed in the console output.
+
+Swagger:
+https://localhost:<port>/swagger
 ```
 
 ## Run Unit Tests

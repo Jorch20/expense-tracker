@@ -1,0 +1,16 @@
+CREATE TABLE Expenses
+(
+    Id UNIQUEIDENTIFIER NOT NULL PRIMARY KEY,
+
+    Description NVARCHAR(500) NOT NULL,
+
+    Amount DECIMAL(18,2) NOT NULL,
+
+    ExpenseDate DATETIME2 NOT NULL,
+
+    UserId UNIQUEIDENTIFIER NOT NULL,
+
+    CONSTRAINT FK_Expenses_Users
+        FOREIGN KEY (UserId)
+        REFERENCES Users(Id)
+);
